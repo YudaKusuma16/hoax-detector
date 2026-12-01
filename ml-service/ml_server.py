@@ -86,14 +86,14 @@ def analyze(payload: AnalyzeRequest):
             url = (payload.url or "").strip()
             if not url:
                 return {"status": "error", "error_msg": "URL tidak boleh kosong."}
-            return detector_service.analyze_url(url, api_key=api_key)
+            return detector_service.analyze_url(url)
 
         if mode == "text":
             text = (payload.text or "").strip()
             title = (payload.title or "").strip()
             if not text:
                 return {"status": "error", "error_msg": "Teks tidak boleh kosong."}
-            return detector_service.analyze_text(text, title=title, api_key=api_key)
+            return detector_service.analyze_text(text, title=title)
 
         return {"status": "error", "error_msg": f"Mode '{mode}' tidak dikenal."}
 

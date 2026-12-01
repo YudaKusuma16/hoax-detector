@@ -176,9 +176,6 @@
                         class="px-2.5 py-1 rounded-md text-xs font-bold tracking-wide uppercase border">
                     {{ currentResult.verdict === 'HOAX' ? 'TERINDIKASI HOAKS' : 'TERVERIFIKASI FAKTUAL' }}
                   </span>
-                  <span v-if="currentResult.language_label" class="px-2 py-0.5 rounded text-[11px] font-medium bg-white/80 text-slate-700 border border-slate-200">
-                    {{ currentResult.language_label }}
-                  </span>
                 </div>
                 <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
                   {{ currentResult.is_hoax ? 'Teks Ini Terindikasi Disinformasi atau Berita Bohong' : 'Teks Ini Terindikasi Berita Resmi dan Faktual' }}

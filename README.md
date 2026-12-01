@@ -18,7 +18,7 @@ web-deteksi-hoax-dep/
 - **Root Directory**: `ml-service`
 - **Environment**: Docker (menggunakan `ml-service/Dockerfile`)
 - **Environment Variables**:
-  - `GEMINI_API_KEY`: API key Google Gemini (opsional, untuk penalaran AI & verifikasi multibahasa)
+  - `GEMINI_API_KEY`: API key Google Gemini (opsional, untuk penalaran AI)
 - **Health Check Path**: `/health`
 
 ### 2. Backend (`backend/`) -> Render (Docker)
