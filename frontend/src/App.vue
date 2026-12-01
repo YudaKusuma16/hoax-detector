@@ -13,7 +13,7 @@
           </div>
           <div>
             <div class="flex items-center space-x-1.5">
-              <span class="text-base font-bold tracking-tight text-slate-900">CekFakta</span>
+              <span class="text-base font-bold tracking-tight text-slate-900">HoaxLens</span>
               <span class="text-[11px] font-medium text-slate-500 uppercase tracking-widest">ID</span>
             </div>
             <p class="text-[11px] text-slate-500 leading-none">Verifikasi & Deteksi Berita</p>
@@ -530,7 +530,7 @@
     <!-- FOOTER -->
     <footer class="bg-white border-t border-slate-200 py-6 mt-12 text-xs text-slate-500">
       <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-        <p>CekFakta ID — Platform Pemeriksaan Fakta & Verifikasi Disinformasi Berita.</p>
+        <p>HoaxLens ID — Platform Pemeriksaan Fakta & Verifikasi Disinformasi Berita.</p>
         <p class="text-slate-400">Mendukung literasi informasi dan jurnalisme berintegritas.</p>
       </div>
     </footer>
@@ -745,7 +745,7 @@ const runGeminiReasoning = async () => {
 const copyShareSummary = () => {
   if (!currentResult.value) return
   const r = currentResult.value
-  const text = `[HASIL VERIFIKASI CEKFAKTA ID]\nJudul: ${r.title}\nVonis: ${r.verdict} (Keyakinan: ${r.confidence}%)\nProbabilitas Hoaks: ${r.prob_hoax}%\nKalimat Terindikasi Hoaks: ${r.stats.high_risk_sentences} dari ${r.stats.total_sentences} kalimat.\n\nDiverifikasi melalui CekFakta ID.`
+  const text = `[HASIL VERIFIKASI HOAXLENS ID]\nJudul: ${r.title}\nVonis: ${r.verdict} (Keyakinan: ${r.confidence}%)\nProbabilitas Hoaks: ${r.prob_hoax}%\nKalimat Terindikasi Hoaks: ${r.stats.high_risk_sentences} dari ${r.stats.total_sentences} kalimat.\n\nDiverifikasi melalui HoaxLens ID.`
   navigator.clipboard.writeText(text).then(() => {
     copyTextStatus.value = 'Tersalin!'
     setTimeout(() => { copyTextStatus.value = '' }, 2500)
