@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual environments & secrets
+.env
+venv/
+ENV/
+env/
+.venv/
+
+# Node & PHP dependencies
+node_modules/
+vendor/
+
+# Large model weights (keep small svm_tfidf_pipeline.joblib for deployment)
+*.bin
+*.pt
+*.pth
+*.pkl
+*.h5
+*.ckpt
+*.safetensors
+
+# Archives & docs
+*.zip
+*.tar.gz
+*.gz
+*.docx
+*.pdf
+*.pptx
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
