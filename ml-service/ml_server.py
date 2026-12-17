@@ -48,6 +48,9 @@ class AnalyzeRequest(BaseModel):
 @app.get("/health")
 def health_check():
     """Verify service health and whether the model is loaded in memory."""
+    global detector_service
+    if detector_service is None:
+        detector_service = HoaxDetectionService()
     return {
         "status": "ok",
         "model_loaded": detector_service is not None,
